@@ -227,8 +227,8 @@ export default function Home() {
             ))}
           </div>
           <div className="mt-12 pt-12 border-t border-purple-500/20 space-y-4 animate-fade-in-up stagger-2">
-            <a href="mailto:donelvisco@donelvico.com" className="block text-lg md:text-2xl font-semibold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent hover:from-purple-300 hover:to-pink-300 transition break-all hover:animate-pulse-glow">
-              donelvisco@donelvico.com
+            <a href="mailto:donelvisco@gmail.com" className="block text-lg md:text-2xl font-semibold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent hover:from-purple-300 hover:to-pink-300 transition break-all hover:animate-pulse-glow">
+              donelvisco@gmail.com
             </a>
             <a href="tel:+2348060060024" className="block text-base md:text-lg text-slate-300 hover:text-purple-400 transition hover:animate-pulse-glow">
               +234 806 006 0024
